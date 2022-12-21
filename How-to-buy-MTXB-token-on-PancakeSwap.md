@@ -2,7 +2,7 @@
 
 1. If you haven't done yet, download and install wallet: https://trustwallet.com/deeplink
 
-2. Add some funds to your wallet in BNB Smart Chain (BSC/BEP20) network. For example BNB or BUSD. You can do it in your wallet using "Buy" button, or on crypto exchanges.
+2. Add some tokens in BNB Smart Chain (BSC/BEP20) network (for example BNB or BUSD) to your wallet. You can do it in your wallet using "Buy" button, or on crypto exchanges. Also please make sure that you have some BNB for transaction fees (by the time of writing this article around 0.001 BNB)
 
 3. Open pancakeswap your web browser using this link: https://pancakeswap.finance/swap?outputCurrency=0x3A146E3EFB59567366b0C94fFfa97273736Adbb1
 
@@ -42,19 +42,19 @@
 
 ![telegram-cloud-photo-size-2-5267241733563990135-y_partial](https://user-images.githubusercontent.com/22348978/208990359-aa38a3d2-747b-4b59-ab03-a1fee7528c67.jpg)
 
-12. Press "Swap".
+13. Press "Swap".
 
-13. Press "Confirm Swap"
+14. Press "Confirm Swap"
 
 ![telegram-cloud-photo-size-2-5267241733563990122-y](https://user-images.githubusercontent.com/22348978/208990456-82f332b3-216f-44a6-8ce5-d54126b6b83a.jpg)
 
-14. You will be redirected to your Trust Wallet to confirm transaction. Press "Confirm"
+15. You will be redirected to your Trust Wallet to confirm transaction. Press "Confirm"
 
 ![telegram-cloud-photo-size-2-5267241733563990123-y](https://user-images.githubusercontent.com/22348978/208990592-4eb80c98-0a98-4749-889a-b4e53ef772bf.jpg)
 
-15. After confirmation and some time for transaction to process bought tokens will be added to your wallet.
+16. After confirmation and some time for transaction to process bought tokens will be added to your wallet.
 
-16. If you don't see tokens in your wallet please follow this instructions to import token in your wallet: TBD link
+17. If you don't see tokens in your wallet please follow this instructions to import token in your wallet: TBD link
 
 # Using desktop and Trust Wallet on mobile phone
 
