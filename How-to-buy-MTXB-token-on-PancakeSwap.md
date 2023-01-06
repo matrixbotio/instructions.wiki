@@ -8,7 +8,7 @@
 
 4. In PancakeSwap go to Trade -> Swap
 
-![telegram-cloud-photo-size-2-5316941231097496277-y](https://user-images.githubusercontent.com/22348978/211069545-35925ae1-61d9-4d64-adb6-9e0a568fefb3.jpg)
+![telegram-cloud-photo-size-2-5316941231097496332-y](https://user-images.githubusercontent.com/22348978/211078109-d2c316f0-2383-45dc-9250-e74a6d63d56f.jpg)
 
 5. Choose the input currency (the one that is on your wallet: BNB, BUSD, USDT, etc):
 
