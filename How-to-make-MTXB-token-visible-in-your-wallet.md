@@ -25,8 +25,36 @@
 
 ![telegram-cloud-photo-size-2-5316941231097496483-y](https://user-images.githubusercontent.com/22348978/211080708-acf5932a-b141-4bb0-9e33-c0bfdcaf61ac.jpg)
 
-7. After saving you will be able to see the token in the list:
+7. After saving you will be able to see the MTXB token in the list:
 
 ![telegram-cloud-photo-size-2-5316941231097496666-y](https://user-images.githubusercontent.com/22348978/211081861-086f0295-2d49-4af4-bbbe-c95a3e800ebd.jpg)
 
 # Metamask
+
+1. Open Metamask app in your browser, enter your passowrd
+
+<img width="345" alt="image" src="https://user-images.githubusercontent.com/22348978/211082288-2e90b160-9957-452d-8397-b69e76dccbc2.png">
+
+2. Choose BNB Smart Chain Network (if it's not in the list - add it)
+
+<img width="351" alt="image" src="https://user-images.githubusercontent.com/22348978/211082529-fac55e11-bf98-4f50-9198-f5ac97cb4893.png">
+
+3. Press "Import tokens"
+
+<img width="348" alt="image" src="https://user-images.githubusercontent.com/22348978/211082918-42af9f65-4673-48bf-a517-30d9a890abd0.png">
+
+4. Enter token contract address: 0x3A146E3EFB59567366b0C94fFfa97273736Adbb1
+
+<img width="347" alt="image" src="https://user-images.githubusercontent.com/22348978/211083145-2052a990-3830-465c-a341-56109db20b85.png">
+
+5. Press "Add custom token"
+
+<img width="346" alt="image" src="https://user-images.githubusercontent.com/22348978/211083409-13dcf5c8-4736-4836-9de6-d931a3dbd8bf.png">
+
+6. Press "Import tokens"
+
+<img width="348" alt="image" src="https://user-images.githubusercontent.com/22348978/211083566-446fe1e9-098a-4041-b71a-248b2c4aeb49.png">
+
+7. You will be able to see the MTXB token in the list
+
+<img width="352" alt="image" src="https://user-images.githubusercontent.com/22348978/211083868-c970ef80-2c6f-4888-a8bb-42e6715bbe31.png">
