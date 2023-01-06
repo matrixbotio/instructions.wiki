@@ -45,4 +45,4 @@
 
 15. After confirmation and some time for transaction to process bought tokens will be added to your wallet.
 
-16. If you don't see tokens in your wallet please follow this instructions to import token in your wallet: TBD link
+16. If you don't see tokens in your wallet please follow this instructions to import token in your wallet: https://github.com/matrixbotio/instructions/wiki/How-to-make-MTXB-token-visible-in-your-wallet
