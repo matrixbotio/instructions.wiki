@@ -27,7 +27,7 @@
 
 ![telegram-cloud-photo-size-2-5267241733563990114-y](https://user-images.githubusercontent.com/22348978/208988459-8c165876-b6cd-4608-810a-7fb6c1eaba40.jpg)
 
-10. If the price impact is more than 0.5% you will need to increase Slippage Tolerance in the settings (set value a bit above the price impact. Ex: if price impact is 3% set slippage tolerance = 4%)
+10. If the price impact is more than 2% you will need to increase Slippage Tolerance in the settings (set value equal or above the price impact)
 
 ![telegram-cloud-photo-size-2-5267241733563990134-y_partial](https://user-images.githubusercontent.com/22348978/208990338-e1b2455c-0679-4e99-a39a-d7c144ee0953.jpg)
 
